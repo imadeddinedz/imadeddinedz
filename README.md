@@ -8,6 +8,7 @@ I build and fix **storefront performance**, **workflow automations**, and **zero
 - **Playwright E2E + Accessibility CI:** Page Object Model test suites + `@axe-core/playwright` WCAG checks wired into GitHub Actions with failure traces.
 
 #### Open-Source Tooling & Starters
+- [**loaftap**](https://github.com/imadeddinedz/loaftap) — Pure-Go (`CGO_ENABLED=0`) CDP profiler for W3C Long Animation Frames (`LoAF`), Base64 VLQ source-map blame, 2-pass HAR-pinned 3P quarantine, layout-verified dead CSS pruning (`.patch`), Mann-Whitney U + Cliff's `d` CI gates (`0.00%` A/A FPR in `100` trials), embedded web inspector, and `stdio` MCP server (`v0.1.0` across Linux, macOS, Windows, and Android ARM64).
 - [**shopify-bloat-audit**](https://github.com/imadeddinedz/shopify-bloat-audit) — Storefront HTML analyzer for leftover app tags, render-blocking `<head>` scripts, CLS risks, and JSON-LD gaps.
 - [**playwright-axe-ci-starter**](https://github.com/imadeddinedz/playwright-axe-ci-starter) — Zero-flake Playwright + `@axe-core/playwright` CI template with trace retention.
 - [**ops-automation-patterns**](https://github.com/imadeddinedz/ops-automation-patterns) — Production n8n `Error Trigger` watchdog, Google Apps Script `LockService` batch sync, and Python HMAC/idempotency guard.
