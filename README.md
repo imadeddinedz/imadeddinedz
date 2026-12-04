@@ -13,5 +13,6 @@ I build and fix **storefront performance**, **workflow automations**, and **zero
 - [**ops-automation-patterns**](https://github.com/imadeddinedz/ops-automation-patterns) — Production n8n `Error Trigger` watchdog, Google Apps Script `LockService` batch sync, and Python HMAC/idempotency guard.
 
 #### Working Together
+- **Live Portfolio:** [**imadeddinedz.github.io**](https://imadeddinedz.github.io/) · **Contra Services:** [**Escrow Offerings**](https://contra.com/imad_eddine_6kio6u47/services) · **Direct Email:** `dev.imadeddine@gmail.com`
 - **Engagement Model:** Preview-first fixed sprints (`$0` upfront to inspect working duplicate theme / staging fork diff; escrow release via [**Contra Services**](https://contra.com/imad_eddine_6kio6u47/services) before go-live).
 - **Focus:** Funded DTC e-commerce stores, SMB workflow automation rescues, and boutique agency overflow engineering (`UTC+1` async, EU/US timezone overlap).
