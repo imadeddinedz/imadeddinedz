@@ -11,8 +11,7 @@ I build and fix **storefront performance**, **workflow automations**, and **zero
 - [**shopify-bloat-audit**](https://github.com/imadeddinedz/shopify-bloat-audit) — Storefront HTML analyzer for leftover app tags, render-blocking `<head>` scripts, CLS risks, and JSON-LD gaps.
 - [**playwright-axe-ci-starter**](https://github.com/imadeddinedz/playwright-axe-ci-starter) — Zero-flake Playwright + `@axe-core/playwright` CI template with trace retention.
 - [**ops-automation-patterns**](https://github.com/imadeddinedz/ops-automation-patterns) — Production n8n `Error Trigger` watchdog, Google Apps Script `LockService` batch sync, and Python HMAC/idempotency guard.
-- [**tareks-webstore**](https://github.com/imadeddinedz/tareks-webstore) — High-tech sports e-commerce storefront (`TypeScript`).
 
 #### Working Together
-- **Email:** `minecraftfdrr@gmail.com`
-- **Payments:** Contra (`0%` fee checkout) · Payoneer · Direct `USDC` (`ETH` / `SOL` / `TRX` / `TON`) & `BTC`
+- **Engagement Model:** Preview-first fixed sprints (`$0` upfront to inspect working duplicate theme / staging fork diff; escrow release via **Contra** before go-live).
+- **Focus:** Funded DTC e-commerce stores, SMB workflow automation rescues, and boutique agency overflow engineering (`UTC+1` async, EU/US timezone overlap).
