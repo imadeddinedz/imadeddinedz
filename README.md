@@ -2,7 +2,7 @@
 
 I'm an Economics undergraduate (`Hassiba Benbouali University of Chlef — El Hassania Campus`) and systems/data-automation & full-stack software engineer based in **Chlef, Algeria (`UTC+1` · CET full-day & `14:00–20:00 UTC+1` US East overlap)**.
 
-**Live Portfolio:** [imadeddinedz.github.io](https://imadeddinedz.github.io/) · **Web CV:** [CV](https://imadeddinedz.github.io/cv.html) ([**Download PDF**](https://imadeddinedz.github.io/Imad_Eddine_CV.pdf)) · **WASM Playground:** [imadeddinedz.github.io/wirevcr/](https://imadeddinedz.github.io/wirevcr/) · **Contra Escrow:** [Services](https://contra.com/imad_eddine_6kio6u47/services) · **Email:** `dev.imadeddine@gmail.com`
+**Live Portfolio:** [imadeddinedz.github.io](https://imadeddinedz.github.io/) · **Case Studies:** [Architecture ADRs](https://imadeddinedz.github.io/case-studies.html) · **Web CV:** [CV](https://imadeddinedz.github.io/cv.html) ([**Download PDF**](https://imadeddinedz.github.io/Imad_Eddine_CV.pdf)) · **WASM Playground:** [imadeddinedz.github.io/wirevcr/](https://imadeddinedz.github.io/wirevcr/) · **Contra Escrow:** [Services](https://contra.com/imad_eddine_6kio6u47/services) · **Email:** `dev.imadeddine@gmail.com`
 
 ---
 
