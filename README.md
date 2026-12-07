@@ -16,7 +16,7 @@ I'm an Economics undergraduate (`Hassiba Benbouali University of Chlef — El Ha
 - [**dagucloud/dagu #4703**](https://github.com/dagucloud/dagu/pull/4703) — Shared `WEBHOOK_PAYLOAD_FILE` copies safely with isolated steps bound to run context and reset evaluated state prior to inline retries.
 - [**dosco/deeporg #701**](https://github.com/dosco/deeporg/pull/701) — Persisted `gj_config apply` writes to configured stores and respected managed artifact stores.
 - [**dosco/deeporg #702**](https://github.com/dosco/deeporg/pull/702) — Added version-checked compare-and-swap (CAS) configuration updates to prevent silent lost concurrent writes.
-- [**kenn-io/agentsview #3675**](https://github.com/kenn-io/agentsview/pull/3675) (`Fixes #3660`) — OpenClaw SQLite `schema_version 43` `navigation_json` decoding, UTF-16 surrogate tolerance, archived text preservation, and edit-fingerprinting parity.
+- [**kenn-io/agentsview #3675**](https://github.com/kenn-io/agentsview/pull/3675) (**Merged** · `Fixes #3660`) — OpenClaw SQLite `schema_version 43` `navigation_json` decoding, UTF-16 surrogate tolerance, archived text preservation, and edit-fingerprinting parity.
 - [**StaysUp/agentbus #268**](https://github.com/StaysUp/agentbus/pull/268) (`Fixes #260`) — Unified `404` session lookup validation (`requireSession`) across context and search routes (contributor-approved, all CI checks passing), plus independent peer review approval on [**#287**](https://github.com/StaysUp/agentbus/pull/287).
 
 #### Production Data Engineering & Client Automation Toolkits
