@@ -15,6 +15,7 @@ I'm an Economics undergraduate (`Hassiba Benbouali University of Chlef — El Ha
 #### Upstream Open-Source Go Contributions & Reviews
 - [**dagucloud/dagu #4694**](https://github.com/dagucloud/dagu/pull/4694) — Prevented shell command substitution of expanded variables in `eval` fields.
 - [**dagucloud/dagu #4703**](https://github.com/dagucloud/dagu/pull/4703) — Shared `WEBHOOK_PAYLOAD_FILE` copies safely with isolated steps bound to run context and reset evaluated state prior to inline retries.
+- [**dagucloud/dagu #4740**](https://github.com/dagucloud/dagu/pull/4740) (`Fixes #4726`) — Serialized GitSync local DAG writes, deletes, renames, extension migrations, and handoff cleanup under `DAGRepository.WithWriteLock`, guarding pull/remote-delete/discard/move paths against mid-sync concurrent overwrite/delete races and verifying base-hash CAS before local removal.
 - [**dagucloud/dagu #4738**](https://github.com/dagucloud/dagu/pull/4738) (`Fixes #4725`) — Renewed scheduler lock leases synchronously with bounded timeout before `TickPlanner` flushes, prevented post-lock-loss startup/unit flushes, and canceled/awaited concurrent `entryReaderImpl.Init` inside `Stop()`.
 - [**dosco/deeporg #701**](https://github.com/dosco/deeporg/pull/701) — Persisted `gj_config apply` writes to configured stores and respected managed artifact stores.
 - [**dosco/deeporg #702**](https://github.com/dosco/deeporg/pull/702) — Added version-checked compare-and-swap (CAS) configuration updates to prevent silent lost concurrent writes.
