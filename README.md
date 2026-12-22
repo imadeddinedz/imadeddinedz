@@ -2,7 +2,7 @@
 
 Systems, backend, data-automation & full-stack engineer based in **Chlef, Algeria (`UTC+1` · full CET overlap & `14:00-20:00 UTC+1` US East overlap)**. 1st-year Commerce & Business Sciences undergraduate at Hassiba Benbouali University of Chlef (El Hassania Campus).
 
-**Portfolio:** [imadeddinedz.github.io](https://imadeddinedz.github.io/) · **Case Studies:** [Architecture ADRs](https://imadeddinedz.github.io/case-studies.html) · **CV:** [Web](https://imadeddinedz.github.io/cv.html) / [**PDF (1 Page)**](https://imadeddinedz.github.io/Imad_Eddine_CV.pdf) · **Live SaaS:** [FolioClose](https://folioclose.imad-api.workers.dev) · **Email:** `dev.imadeddine@gmail.com`
+**Portfolio:** [imadeddinedz.github.io](https://imadeddinedz.github.io/) · **Case Studies:** [Architecture ADRs](https://imadeddinedz.github.io/case-studies.html) · **CV:** [Web](https://imadeddinedz.github.io/cv.html) / [**PDF (1 Page)**](https://imadeddinedz.github.io/Imad_Eddine_CV.pdf) · **English:** [EF SET C1 Advanced (64/100)](https://cert.efset.org/en/amk9Ri) · **Live SaaS:** [FolioClose](https://folioclose.imad-api.workers.dev) · **Email:** `dev.imadeddine@gmail.com`
 
 ---
 
