@@ -22,6 +22,6 @@ Systems, backend, data-automation & full-stack engineer based in **Chlef, Algeri
 - [**lendloop**](https://github.com/imadeddinedz/lendloop) - Next.js 15, Clerk auth, Convex backend, self-hosted `n8n` + Postgres with HMAC-SHA256 webhooks (`300s` replay guard) and `20/20` Vitest specs.
 
 #### Production Data & Operations Experience
-- **Vision / LG Distributor (Chlef, Algeria · 2026 - Present):** Connected 3 showroom ERP databases (Chlef, Medea, Relizane) plus a wholesale depot ERP into a unified 5-page Power BI model; prepared Konka TV CKD manufacturing specs (~`3,000` initial units); supported marketing, pricing, and vendor coordination with Chinese suppliers.
+- **Vision / LG Distributor (Chlef, Algeria · 2026 - Present):** Connected 3 showroom ERP databases (Chlef, Medea, Relizane) plus a wholesale depot ERP into a unified 5-page Power BI model; supported digital marketing, pricing analysis, product specification prep, and international supplier coordination.
 - **OptiDZ (`optidz.com` · 2026, Paused):** Built an Electron local DB bridge, schema auto-discovery API (Node.js, Express, Prisma, PostgreSQL), Next.js 14 dashboard, AWS Bedrock Q&A assistant, and Terraform IaC (~`90%` ready before AWS account access loss).
 - **Automation Starters:** [**shopify-bloat-audit**](https://github.com/imadeddinedz/shopify-bloat-audit) · [**playwright-axe-ci-starter**](https://github.com/imadeddinedz/playwright-axe-ci-starter) · [**ops-automation-patterns**](https://github.com/imadeddinedz/ops-automation-patterns)
